@@ -108,8 +108,11 @@ h1 span { display: block; margin-bottom: .12em; }
 .dates .deadline { color: var(--green); font-weight: 700; }
 
 .organizers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.65rem; }
-.person { padding: 1.15rem; border: 1px solid var(--line); border-radius: .25rem; }
-.person img { width: 5.4rem; height: 5.4rem; margin-bottom: .86rem; border-radius: 50%; object-fit: cover; background: #edf0e9; }
+.person { --portrait-size: 5.4rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: .25rem; }
+.person > img, .portrait-crop { width: var(--portrait-size); height: var(--portrait-size); margin-bottom: .86rem; border-radius: 50%; background: #edf0e9; }
+.person img { object-fit: cover; }
+.portrait-crop { display: block; overflow: hidden; }
+.portrait-crop img { width: 100%; height: 100%; transform: scale(1.23); }
 .person h3 a { color: var(--ink); text-decoration: none; }
 .person h3 a:hover { color: var(--green); text-decoration: underline; }
 .person p { margin-bottom: 0; font-size: 1rem; }
@@ -191,8 +194,8 @@ h1 span { display: block; margin-bottom: .12em; }
   .hero-actions { display: grid; justify-items: center; }
   .hero-actions .button, .submit-grid .button { width: 100%; justify-content: center; }
   .organizers-grid { grid-template-columns: 1fr; }
-  .person { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: .6rem .8rem; align-items: center; }
-  .person img { width: 3.6rem; height: 3.6rem; margin: 0; }
+  .person { --portrait-size: 3.6rem; display: grid; grid-template-columns: var(--portrait-size) minmax(0, 1fr); gap: .6rem .8rem; align-items: center; }
+  .person > img, .portrait-crop { margin: 0; }
   .person .affiliation { margin-bottom: 0; }
   .person > p { grid-column: 1 / -1; }
 }
