@@ -119,7 +119,7 @@ h1 span { display: block; margin-bottom: .12em; }
 .person .affiliation { margin: .23rem 0 .6rem; color: var(--green); font-weight: 600; line-height: 1.22; }
 
 .papers { background: #f4f7f4; border-top: 1px solid var(--line); }
-.papers-list { max-width: 81ch; margin: 1.5rem 0 0; padding-left: 1.3rem; }
+.papers-list { max-width: 108ch; margin: 1.5rem 0 0; padding-left: 1.3rem; }
 .papers-list li + li { margin-top: 1.05rem; }
 .papers-list li::marker { color: var(--green); }
 .papers-list p { margin: 0; font-size: 1rem; }
