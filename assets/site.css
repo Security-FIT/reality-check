@@ -89,11 +89,9 @@ h1 span { display: block; margin-bottom: .12em; }
 .about, .format { display: grid; grid-template-columns: .88fr 1.12fr; align-items: start; gap: 1.35rem clamp(2rem, 7vw, 7rem); }
 .about-copy, .format > div + div { padding-top: .21rem; }
 .research { background: var(--cream); border-block: 1px solid #ece6d9; }
-.research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.8rem; }
-.research-grid article { padding: 1.25rem 1.35rem 1.4rem; border: 1px solid #e5e4da; border-top: .23rem solid var(--green); border-radius: .22rem; background: #fff; }
-.research-grid article:nth-child(2) { border-top-color: #bc761e; }
-.research-grid article:nth-child(3) { border-top-color: #b12b28; }
-.research-grid p { margin-top: .55rem; }
+.research-topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4rem); margin: 1.4rem 0 0; padding-inline-start: 1.3rem; }
+.research-topics li { padding: .65rem 0; border-bottom: 1px solid #e5e4da; font-weight: 600; }
+.research-topics li::marker { color: var(--green); }
 .scope-note { max-width: 78ch; margin-top: 1.65rem; }
 
 .submission { background: #e8efe8; border-block: 1px solid #d8e5da; }
@@ -171,9 +169,7 @@ h1 span { display: block; margin-bottom: .12em; }
   .event-inner strong { font-size: 1.02rem; }
 
   .about, .format, .submit-grid { grid-template-columns: 1fr; gap: 1.1rem; }
-  .research-grid { grid-template-columns: 1fr; gap: .65rem; margin-top: 1.15rem; }
-  .research-grid article { padding: .85rem 1rem; }
-  .research-grid p { margin-top: .35rem; }
+  .research-topics { grid-template-columns: 1fr; margin-top: .8rem; }
   .submission-steps { margin-block: .85rem 1rem; }
   .dates { padding: 1rem; }
   .dates dl div { display: grid; grid-template-columns: minmax(0, 1fr) auto; }

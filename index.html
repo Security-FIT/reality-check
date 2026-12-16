@@ -54,7 +54,7 @@
         <h2 id="about-title">What makes a detector usable?</h2>
       </div>
       <div class="about-copy">
-        <p>Brno University of Technology and Phonexia spent three years working to supply deepfake speech detectors to the Czech police. The team needed representative training data it could use commercially. It had to work out how to test the detector against users’ requirements and what users could conclude from a score.</p>
+        <p>This session grew out of <em>The Last Mile of Deepfake Speech Detection</em>, an experience report from a three-year project between Brno University of Technology and Phonexia to develop a detector for the Czech police. The report describes practical problems teams face when delivering a detector, from finding representative training data licensed for commercial use to testing it on the recordings users encounter and helping them interpret its scores.</p>
         <p>We want to shift more research and development toward deploying and operating detectors. We’re bringing researchers, industry developers, and users together to compare what users need with what detectors can deliver today and decide where to focus next.</p>
         <a class="text-link" href="https://www.isca-archive.org/spsc_2026/firc26_spsc.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">Read the experience report</a>
       </div>
@@ -64,21 +64,17 @@
       <div class="wrap">
         <p class="eyebrow">Research scope</p>
         <h2 id="research-title">What we’re looking for</h2>
-        <p class="section-intro">We welcome new methods and findings on deploying, using, and maintaining deepfake speech detectors. If your paper proposes a new model, show what your evaluation tells us about how it would perform in a specific setting where people would use it.</p>
-        <div class="research-grid">
-          <article>
-            <h3>Training data and access</h3>
-            <p>Which recordings should go into the training set to improve performance in the intended setting, and do their licences permit that use?</p>
-          </article>
-          <article>
-            <h3>Testing for intended use</h3>
-            <p>How often does a detector flag genuine speech or miss a deepfake on the kinds of recordings users work with? How can teams estimate those errors when labelled recordings are scarce?</p>
-          </article>
-          <article>
-            <h3>Scores and updates</h3>
-            <p>What can users conclude from a score, and how should a detector communicate uncertainty? When should teams recalibrate or update a detector, and how should they test the change?</p>
-          </article>
-        </div>
+        <p class="section-intro">We welcome work on deploying, using, and maintaining deepfake speech detectors. If you propose a new model, explain which deployment problem it addresses and test it under conditions that match its intended use.</p>
+        <ul class="research-topics">
+          <li>Data selection for training, testing, calibration, and adaptation</li>
+          <li>Data access, licensing, and legal constraints</li>
+          <li>Realistic testing and error estimation with scarce labels</li>
+          <li>Score calibration and thresholds for specific applications</li>
+          <li>Detector integration and deployment workflows</li>
+          <li>Drift monitoring, model updates, and MLOps</li>
+          <li>Explainability and communication of uncertainty</li>
+          <li>How practitioners use detector results in their decisions</li>
+        </ul>
         <p class="scope-note"><strong>Methods and deployment studies.</strong> You can submit a methods paper without access to a deployed detector. For deployment studies and failure analyses, explain what happened, how you investigated it, and what other teams can learn.</p>
       </div>
     </section>
@@ -101,9 +97,9 @@
           <h2 id="submit-title">How to submit</h2>
           <ol class="submission-steps">
             <li><div><strong>Prepare a regular paper.</strong> Use the official <a href="https://interspeech2027.org/for_authors/prepare-a-submission/" target="_blank" rel="noopener" aria-describedby="new-tab-description">Interspeech 2027 LaTeX paper kit</a> and check the anonymity and submission requirements.</div></li>
-            <li><div><strong>Submit through Microsoft CMT.</strong> Select this special session if it appears on the submission form.</div></li>
+            <li><div><strong>Submit through Microsoft CMT.</strong> Select “Reality Check: Deploying and Using Deepfake Speech Detectors” from the list of submission topics.</div></li>
           </ol>
-          <p>Papers follow the regular Interspeech schedule and double-blind review.</p>
+          <p>Special session papers follow the same schedule and double-blind review process as regular Interspeech papers.</p>
           <a class="button" href="https://interspeech2027.org/for_authors/submit-a-paper/" target="_blank" rel="noopener" aria-describedby="new-tab-description">Official submission page</a>
         </div>
         <aside class="dates" aria-labelledby="dates-title">
@@ -163,7 +159,7 @@
             <h3><a href="https://uefconnect.uef.fi/en/tomi.kinnunen/">Tomi H. Kinnunen</a></h3>
             <p class="affiliation">University of Eastern Finland</p>
           </div>
-          <p>Professor of speech technology and co-founder of ASVspoof. He develops evaluation methods that account for the costs of errors in speaker verification and spoofing detection.</p>
+          <p>Professor of speech technology and head of the Computational Speech Group. He studies speaker recognition, voice transformation, and spoofing countermeasures. He co-founded ASVspoof.</p>
         </article>
         <article class="person">
           <img src="assets/junichi.webp" alt="" width="320" height="320" loading="lazy" decoding="async">
@@ -187,7 +183,7 @@
             <h3><a href="https://takhemlata.github.io/">Hemlata Tak</a></h3>
             <p class="affiliation">Pindrop</p>
           </div>
-          <p>Senior research scientist working on deepfake detection for call centers, multimedia, and real-time meetings. She co-organized the Interspeech 2025 source-tracing session.</p>
+          <p>Senior research scientist working on deepfake detection for call centers, multimedia, and real-time meetings. She co-developed AASIST, an audio anti-spoofing system, and co-organized the Interspeech 2025 source-tracing session.</p>
         </article>
         <article class="person">
           <img src="assets/adriana.webp" alt="" width="320" height="320" loading="lazy" decoding="async">
@@ -205,7 +201,7 @@
         <h2 id="papers-title">Relevant work by the organizers</h2>
         <ul class="papers-list">
           <li>
-            <p>Firc, A., Malinka, K., Staněk, V., Hlaváček, M., &amp; Bartoň, M. (2026). <a href="https://arxiv.org/abs/2608.17585" target="_blank" rel="noopener" aria-describedby="new-tab-description">The Last Mile of Deepfake Speech Detection: An Industry–Academia Experience Report</a>. <cite>Proc. SPSC</cite>, 112–119.</p>
+            <p>Firc, A., Malinka, K., Staněk, V., Hlaváček, M., &amp; Bartoň, M. (2026). <a href="https://www.isca-archive.org/spsc_2026/firc26_spsc.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">The Last Mile of Deepfake Speech Detection: An Industry–Academia Experience Report</a>. <cite>Proc. SPSC</cite>, 112–119.</p>
             <p class="paper-note">Reports the problems with data, testing, and score interpretation that the team encountered while developing a detector for the Czech police.</p>
           </li>
           <li>
@@ -217,23 +213,43 @@
             <p class="paper-note">Tests whether detection performance drops because new samples are harder or because the training and test data differ.</p>
           </li>
           <li>
-            <p>Staněk, V., Trnovská, E., Malinka, K., &amp; Firc, A. (2026). <a href="https://arxiv.org/abs/2606.10911" target="_blank" rel="noopener" aria-describedby="new-tab-description">Ethical and Technical Limits of Deepfake Speech Datasets</a>. <cite>Proc. Interspeech</cite>, 2340–2345.</p>
+            <p>Staněk, V., Trnovská, E., Malinka, K., &amp; Firc, A. (2026). <a href="https://www.isca-archive.org/interspeech_2026/stanek26b_interspeech.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">Ethical and Technical Limits of Deepfake Speech Datasets</a>. <cite>Proc. Interspeech</cite>, 2340–2345.</p>
             <p class="paper-note">Audits 39 datasets and identifies missing demographic information and shared source recordings that limit what evaluations can establish.</p>
           </li>
           <li>
-            <p>Shim, H.-J., Jung, J.-W., Kinnunen, T., Evans, N., Bonastre, J.-F., &amp; Lapidot, I. (2024). <a href="https://arxiv.org/abs/2403.01355" target="_blank" rel="noopener" aria-describedby="new-tab-description">a-DCF: An Architecture Agnostic Metric with Application to Spoofing-Robust Speaker Verification</a>. <cite>Proc. Odyssey</cite>, 158–164.</p>
+            <p>Combei, D., Stan, A., Oneata, D., Müller, N., &amp; Cucu, H. (2025). <a href="https://www.isca-archive.org/interspeech_2025/combei25_interspeech.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">Unmasking real-world audio deepfakes: A data-centric approach</a>. <cite>Proc. Interspeech</cite>, 5343–5347.</p>
+            <p class="paper-note">Tests detectors on deepfakes collected online and shows how training data selection improves performance on those recordings.</p>
+          </li>
+          <li>
+            <p>Stan, A., Combei, D., Oneata, D., &amp; Cucu, H. (2025). <a href="https://www.isca-archive.org/interspeech_2025/stan25_interspeech.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">TADA: Training-free Attribution and Out-of-Domain Detection of Audio Deepfakes</a>. <cite>Proc. Interspeech</cite>, 1543–1547.</p>
+            <p class="paper-note">Tests a training-free method for attributing audio deepfakes to known generators and flagging samples outside the reference set.</p>
+          </li>
+          <li>
+            <p>Pascu, O., Stan, A., Oneata, D., Oneata, E., &amp; Cucu, H. (2024). <a href="https://www.isca-archive.org/interspeech_2024/pascu24_interspeech.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">Towards generalisable and calibrated audio deepfake detection with self-supervised representations</a>. <cite>Proc. Interspeech</cite>, 4828–4832.</p>
+            <p class="paper-note">Evaluates how well detectors built on frozen speech representations generalize and how well their scores are calibrated across datasets.</p>
+          </li>
+          <li>
+            <p>Shim, H.-J., Jung, J.-W., Kinnunen, T., Evans, N., Bonastre, J.-F., &amp; Lapidot, I. (2024). <a href="https://www.isca-archive.org/odyssey_2024/shim24_odyssey.html" target="_blank" rel="noopener" aria-describedby="new-tab-description">a-DCF: An Architecture Agnostic Metric with Application to Spoofing-Robust Speaker Verification</a>. <cite>Proc. Odyssey</cite>, 158–164.</p>
             <p class="paper-note">Proposes a metric that accounts for how often different cases occur and what each kind of error costs.</p>
           </li>
           <li>
-            <p>Wang, X., Ge, W., &amp; Yamagishi, J. (2026). <a href="https://arxiv.org/abs/2509.10086" target="_blank" rel="noopener" aria-describedby="new-tab-description">Towards Data Drift Monitoring for Speech Deepfake Detection in the Context of MLOps</a>. <cite>Proc. IEEE ICASSP</cite>.</p>
+            <p>Wang, X., Ge, W., &amp; Yamagishi, J. (2026). <a href="https://doi.org/10.1109/ICASSP55912.2026.11464546" target="_blank" rel="noopener" aria-describedby="new-tab-description">Towards Data Drift Monitoring for Speech Deepfake Detection in the Context of MLOps</a>. <cite>Proc. IEEE ICASSP</cite>, 18052–18056.</p>
             <p class="paper-note">Studies how to detect changes caused by new synthesis systems and measures how fine-tuning affects detection errors.</p>
+          </li>
+          <li>
+            <p>Prokeš, L., Staněk, V., Firc, A., &amp; Malinka, K. (2026). <a href="https://arxiv.org/abs/2610.16826" target="_blank" rel="noopener" aria-describedby="new-tab-description">Unsupervised Data Drift Monitoring for Deployed Deepfake Speech Detectors</a>. <cite>IEEE WIFS</cite> (preprint).</p>
+            <p class="paper-note">Tests whether detectors can flag unfamiliar inputs for review during operation without needing labels for incoming recordings.</p>
           </li>
           <li>
             <p>Malinka, K., Firc, A., Šalko, M., Prudký, D., Radačovská, K., &amp; Hanáček, P. (2024). <a href="https://doi.org/10.1186/s13640-024-00641-4" target="_blank" rel="noopener" aria-describedby="new-tab-description">Comprehensive Multiparametric Analysis of Human Deepfake Speech Recognition</a>. <cite>EURASIP Journal on Image and Video Processing</cite>, 2024, article 24.</p>
             <p class="paper-note">Tests whether advance warning, language, speaker characteristics, and audio quality affect how well people recognize deepfake speech.</p>
           </li>
           <li>
-            <p>Wang, X., Delgado, H., Evans, N., Liu, X., Kinnunen, T., Tak, H., Lee, K. A., Kukanov, I., Sahidullah, M., Todisco, M., &amp; Yamagishi, J. (2026). <a href="https://arxiv.org/abs/2601.03944" target="_blank" rel="noopener" aria-describedby="new-tab-description">ASVspoof 5: Evaluation of Spoofing, Deepfake, and Adversarial Attack Detection Using Crowdsourced Speech</a>. <cite>IEEE Transactions on Audio, Speech and Language Processing</cite>, 34, 2354–2367.</p>
+            <p>Malinka, K., Firc, A., Šalko, M., Perešíni, M., &amp; Staněk, V. (2026). <a href="https://arxiv.org/abs/2611.37073" target="_blank" rel="noopener" aria-describedby="new-tab-description">Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech</a>. <cite>IEEE WIFS</cite> (preprint).</p>
+            <p class="paper-note">Studies how forensic voice examiners assess synthetic speech and whether it can receive same-speaker support in a casework-style comparison.</p>
+          </li>
+          <li>
+            <p>Wang, X., Delgado, H., Evans, N., Liu, X., Kinnunen, T., Tak, H., Lee, K. A., Kukanov, I., Sahidullah, M. D., Todisco, M., &amp; Yamagishi, J. (2026). <a href="https://doi.org/10.1109/TASLPRO.2026.3682962" target="_blank" rel="noopener" aria-describedby="new-tab-description">ASVspoof 5: Evaluation of Spoofing, Deepfake, and Adversarial Attack Detection Using Crowdsourced Speech</a>. <cite>IEEE Transactions on Audio, Speech and Language Processing</cite>, 34, 2354–2367.</p>
             <p class="paper-note">Analyzes submissions from 53 teams and examines calibration, adversarial attacks, and neural audio compression.</p>
           </li>
         </ul>
@@ -253,7 +269,7 @@
       </ul>
       <div class="footer-meta">
         <a class="footer-title" href="#main">Reality Check: Deploying and Using Deepfake Speech Detectors</a>
-        <p class="updated">Last updated <time datetime="2026-12-15">15 December 2026</time></p>
+        <p class="updated">Last updated <time datetime="2026-12-16">16 December 2026</time></p>
       </div>
     </div>
   </footer>
